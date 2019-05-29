@@ -1,23 +1,12 @@
 Welcome to the WeatherForecasting wiki!
 
-{|
-! style="text-align:left;"| Предмет
-! Количество
-! Цена
-|-
+{| class="wikitable" style="color:green; background-color:#ffffcc;" cellpadding="10"
 |Апельсин
-|10
-|7.00
+|Яблоко
 |-
 |Хлеб
-|4
-|3.00
+|Пирог
 |-
 |Масло
-|1
-|5.00
-|-
-!Всего
-|
-|15.00
+|Мороженое 
 |}
